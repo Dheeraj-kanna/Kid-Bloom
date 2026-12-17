@@ -2,7 +2,7 @@
 
 > A bright, playful learning world that helps children practise speech, build positive habits, and celebrate progress.
 
-KidBloom turns everyday learning into short, colourful activities. Children can explore speech practice, phonics, counting, animals, emotions, memory games, calming activities, and rewards in one friendly experience.
+KidBloom turns everyday learning into short, colourful activities. Children can explore speech practice, phonics, counting, animals, emotions, memory games, calming activities, and rewards in one friendly experience. 
 
 ![KidBloom dashboard](docs/screenshots/dashboard.png)
 
@@ -79,4 +79,4 @@ KidBloom is currently a front-end prototype. Profiles, progress, and the parent 
 
 ---
 
-Made with care for curious young learners.
+Made with care for curious young learners!
